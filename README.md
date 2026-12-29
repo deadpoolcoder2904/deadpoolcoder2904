@@ -24,7 +24,7 @@
 - 🎓 B.Tech in **Artificial Intelligence & Data Science** (2021–2025), Shree Balaji Institute of Technology & Management, RGPV — CGPA 7.25
 - 💼 Completed a **Data Scientist Internship at CodSoft** (Jun 2025 – Sep 2025) — benchmarked ML algorithms up to **91% accuracy / 0.89 F1**, improved model accuracy by **30%** through EDA & feature engineering
 - 🔍 Actively looking for **Data Science, Data Analyst, ML Engineer, and AI** roles
-- 🌍 Open to opportunities in **India (Hyderabad, Bangalore, Pune)** and **Dubai / UAE**
+- 🌍 Open to opportunities in **India (Hyderabad, Bangalore, Pune)** and **Across the India and Abroad**
 - 📜 Certified in Machine Learning (Andrew Ng, Coursera), SQL for Data Analysis (Coursera), and Power BI for Data Analytics (Microsoft)
 - 🏆 Compete in coding contests (Python, NumPy, pandas)
 - 📷 When I'm not looking at data, I'm usually behind a camera
